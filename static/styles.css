@@ -1395,3 +1395,11 @@ button.shop-compact-card:hover .strip div:nth-child(2){transition-delay:.03s}but
 /* current tab stays in place: highlight only, no lift */
 .sidebar .nav-item.active{transform:none!important;box-shadow:none!important}
 @media(min-width:768px){.sidebar .nav-item.active{background:rgba(255,255,255,.85)!important}}
+/* badges stay on one line; the text beside them wraps instead */
+.drop-pill,.flat-pill,.overdue-pill,.pick-pill,.status-pill-ok,.status-pill-warn,.sample-tag,.metric-chip,.rank-pill{white-space:nowrap;flex-shrink:0}
+*:has(>.overdue-pill,>.status-pill-ok,>.status-pill-warn,>.metric-chip.drop,>.drop-pill)>div:first-child{min-width:0;flex:1}
+.shop-card-top{display:flex!important;align-items:flex-start;gap:12px}
+.shop-card-top>div:first-child{flex:1 1 0!important;min-width:0;max-width:none!important}
+.shop-card-top .shop-sub{max-width:none!important;width:auto!important}
+/* phones: badge sits under the details so the text gets the full width */
+@media(max-width:767px){.shop-card-top{flex-direction:column;gap:8px}.shop-card-top>div:first-child{flex:none!important;width:100%}.shop-card-top>span{align-self:flex-start}}
