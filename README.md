@@ -13,6 +13,13 @@ Built with **Python 3 standard library**, **SQLite**, and **plain HTML/CSS/JS** 
 
 ---
 
+## Try it Live Link
+
+Live: https://intersect-bdm.onrender.com
+
+Free hosting sleeps when idle, so the first load can take up to a minute.
+Visits you save are reset when the server restarts or sleeps.
+
 ## Run Locally
 
 1. Start the server:
